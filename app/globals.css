@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --page: #F2F2F2;
+  --panel: #D9D9DC;
+  --accent: #1C1C1E;
+  --accent-bg: #EDEDED;
+}
+
+[data-theme="mono"]      { --accent: #1C1C1E; --accent-bg: #EDEDED; }
+[data-theme="cream"]     { --accent: #8A8A86; --accent-bg: #F5F5F0; }
+[data-theme="green"]     { --accent: #3F6F3F; --accent-bg: #E7F2E5; }
+[data-theme="blue"]      { --accent: #3D6690; --accent-bg: #E7EFF6; }
+[data-theme="tan"]       { --accent: #7A5A3C; --accent-bg: #F5EDE3; }
+[data-theme="mint"]      { --accent: #1F7E64; --accent-bg: #E3F5EF; }
+[data-theme="lavender"]  { --accent: #6A5DB0; --accent-bg: #EFEDFA; }
+[data-theme="pink"]      { --accent: #A5405C; --accent-bg: #FBEBEF; }
+[data-theme="slate"]     { --accent: #2B2B2E; --accent-bg: #EDEDEF; }
+[data-theme="blue-gray"] { --accent: #4E5C7A; --accent-bg: #EEF0F5; }
+[data-theme="indigo"]    { --accent: #332C70; --accent-bg: #EDEBF6; }
+[data-theme="mauve"]     { --accent: #7A4258; --accent-bg: #F6ECF0; }
+
+body {
+  background: var(--page);
+  color: #1C1C1E;
+}
+
+.accent { color: var(--accent); }
+.accent-bg { background: var(--accent-bg); }
+.accent-fill { background: var(--accent); }
+.panel { background: var(--panel); }
+
+.btn-dark {
+  background: #1C1C1E;
+  color: white;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: opacity 0.15s;
+}
+.btn-dark:hover { opacity: 0.85; }
+
+.watermark {
+  position: absolute;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  opacity: 0.14;
+  color: #1C1C1E;
+  pointer-events: none;
+  white-space: nowrap;
+  user-select: none;
+}
